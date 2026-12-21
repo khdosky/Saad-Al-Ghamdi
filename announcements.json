@@ -3,10 +3,10 @@
     {
       "id": "notice_001",
       "enabled": true,
-      "title": "Welcome to Al-Minshawi Quran",
-      "message": "Listen to complete Holy Quran recitations with child repetition in high audio quality.",
+      "title": "Welcome to Saad Al-Ghamdi Quran",
+      "message": "Listen to complete Holy Quran recitations by Saad Al-Ghamdi in high audio quality.",
       "action_label": "Open App",
-      "action_url": "https://play.google.com/store/apps/details?id=com.tuimultipurpose.minshawikid",
+      "action_url": "",
       "publish_at": "",
       "expires_at": ""
     }
